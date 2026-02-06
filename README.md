@@ -1,1 +1,1 @@
-# lab-4-php
+Database lab4php created and subscribers table imported.
