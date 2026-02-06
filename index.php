@@ -1,34 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>COMP1006 - Lab Four</title>
+    <title>Subscribe to Our Mailing List</title>
 </head>
-
 <body>
 
-    <main class="container mt-4">
-        <h1>Subscribe to Our Mailing List</h1>
+    <h1>Subscribe to Our Mailing List</h1>
 
-        <form action="process.php" method="post" class="mt-3">
-            <label class="form-label" for="first_name">First Name</label>
-            <input class="form-control" type="text" id="first_name" name="first_name">
+    <form method="post" action="process.php">
 
-            <label class="form-label mt-3" for="last_name">Last Name</label>
-            <input class="form-control" type="text" id="last_name" name="last_name">
+        <label for="first_name">First Name</label>
+        <input type="text" name="first_name" id="first_name" required>
 
-            <label class="form-label mt-3" for="email">Email Address</label>
-            <input class="form-control" type="email" id="email" name="email">
+        <label for="last_name">Last Name</label>
+        <input type="text" name="last_name" id="last_name" required>
 
-            <button class="btn btn-primary mt-4" type="submit">Subscribe</button>
-        </form>
+        <label for="email">Email Address</label>
+        <input type="email" name="email" id="email" required>
 
-        <p class="mt-4">
-            <a href="subscribers.php">View Subscribers</a>
-        </p>
-    </main>
+        <button type="submit">Subscribe</button>
+
+    </form>
+
+    <p>
+        <a href="subscribers.php">View Subscribers</a>
+    </p>
+
 </body>
-
 </html>
